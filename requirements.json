@@ -1,0 +1,14 @@
+[
+  {
+    "id": "REQ-001",
+    "text": "The system shall send an alert to the clinician if a patient’s heart rate exceeds 150 bpm."
+  },
+  {
+    "id": "REQ-002",
+    "text": "When a medication order is placed, the system must check the patient’s allergies and warn if there is a conflict."
+  },
+  {
+    "id": "REQ-003",
+    "text": "The system shall encrypt patient data at rest using AES-256."
+  }
+]

@@ -1,0 +1,77 @@
+[
+  {
+    "id": "TC-REQ-001-1",
+    "title": "Alert when heart rate exceeds 150 bpm",
+    "preconditions": [
+      "Patient record exists"
+    ],
+    "steps": [
+      "Simulate patient heart rate > 150 bpm"
+    ],
+    "expected_result": [
+      "System sends alert to clinician within 5 minutes"
+    ],
+    "test_type": [
+      "functional",
+      "safety"
+    ],
+    "traceability": {
+      "requirement_id": "REQ-001",
+      "standard_mapping": [
+        "IEC-62304"
+      ],
+      "risk_level": "high"
+    },
+    "privacy_flag": "PHI_PRESENT"
+  },
+  {
+    "id": "TC-REQ-002-1",
+    "title": "Check allergies during medication order",
+    "preconditions": [
+      "Patient has recorded allergy"
+    ],
+    "steps": [
+      "Place medication order with allergy conflict"
+    ],
+    "expected_result": [
+      "System warns clinician of allergy conflict"
+    ],
+    "test_type": [
+      "integration",
+      "safety"
+    ],
+    "traceability": {
+      "requirement_id": "REQ-002",
+      "standard_mapping": [
+        "FDA Safety"
+      ],
+      "risk_level": "high"
+    },
+    "privacy_flag": "PHI_PRESENT"
+  },
+  {
+    "id": "TC-REQ-003-1",
+    "title": "Verify AES-256 encryption of patient data",
+    "preconditions": [
+      "Database configured with encryption"
+    ],
+    "steps": [
+      "Store patient record",
+      "Inspect storage"
+    ],
+    "expected_result": [
+      "Data is encrypted with AES-256 algorithm"
+    ],
+    "test_type": [
+      "security"
+    ],
+    "traceability": {
+      "requirement_id": "REQ-003",
+      "standard_mapping": [
+        "ISO 27001"
+      ],
+      "risk_level": "high"
+    },
+    "privacy_flag": "PHI_PRESENT"
+  }
+]
